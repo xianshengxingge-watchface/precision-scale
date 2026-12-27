@@ -1,0 +1,89 @@
+{
+  "item": {
+    "id": "979895130374",
+    "restype": "watchface",
+    "name": "精密刻度",
+    "description": "灵感来自精密仪器的刻度尺，三条发光的色带上各有一枚白色游标。",
+    "preview": [
+      "media/1-O66.png",
+      "media/2-O65.png",
+      "media/3-P62.png",
+      "media/4-P67.png",
+      "media/5-AOD.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "xianshengxingge",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.2",
+      "file_name": "downloads/xmb10.bin",
+      "versionCode": 65538
+    },
+    "xmrw5": {
+      "version": "1.0.1",
+      "file_name": "downloads/xmrw5.bin",
+      "versionCode": 65537
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmb11.bin",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmb10p.bin",
+      "versionCode": 65536
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmrw6.bin",
+      "versionCode": 65536
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmws5.bin",
+      "versionCode": 65536
+    },
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmws3.bin",
+      "versionCode": 65536
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmb9.bin",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmb9p.bin",
+      "versionCode": 65536
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmws4.bin",
+      "versionCode": 65536
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmws441.bin",
+      "versionCode": 65536
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/xmws541.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
